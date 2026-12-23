@@ -29,3 +29,7 @@
 
 - [地址簿公開資訊下載頁面](https://www.good.nat.gov.tw/regcenter/download)
 - [國家發展委員會檔案管理局](https://www.archives.gov.tw/)
+
+## 授權
+
+本教學的原創內容以 CC0 1.0 釋出，任何人均可自由使用、修改及散布，包括商業用途，無須標示作者。政府網站、連結及其他第三方內容不在此聲明範圍內，仍依各自權利與條款處理。授權詳情：[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hant)。
